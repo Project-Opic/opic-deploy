@@ -1,0 +1,41 @@
+sections: [hero, cards, cta]
+
+hero:
+  align: center
+  eyebrow: 'OPIC 平台 · 统一部署与运维'
+  title_lines:
+    - words: [{ text: '一个配置源，' }]
+    - words: [{ text: '一套可复现的现场部署。' }]
+  lead: '单一 .env 收敛端口、口令与目录；分层 stack 按拓扑序启动；九项门禁统一收口。'
+  actions:
+    - { label: '阅读文档', url: docs/, icon: fa-solid fa-book, style: primary }
+    - { label: '查看部署顺序', url: docs/domain/, icon: fa-solid fa-list-ol, style: ghost }
+
+cards:
+  eyebrow: 工程资产
+  title: '部署资产与工程文档'
+  columns: 4
+  items:
+    - title: '文档'
+      desc: '定位、快速开始、架构、部署、运维、参考与 FAQ。'
+      icon: fa-solid fa-book-open
+      url: docs/
+    - title: '设计'
+      desc: 'ADR：单一配置源、启动顺序与职责边界。'
+      icon: fa-solid fa-code-branch
+      url: design/
+    - title: '贡献'
+      desc: 'SDD 工作流与两层工作记忆规范。'
+      icon: fa-solid fa-people-group
+      url: contribute/
+    - title: '博客'
+      desc: '发布公告与工程动态。'
+      icon: fa-solid fa-pen-nib
+      url: blog/
+
+cta:
+  title: '从 F0 主机前置开始，按门禁逐栈拉起。'
+  text: '`bin/install-step1.sh` 幂等执行 F0~F8；`bin/verify-step1.sh` 九项门禁随时重跑。'
+  label: '立即开始'
+  url: docs/quickstart/
+  style: primary
